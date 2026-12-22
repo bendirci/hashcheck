@@ -61,6 +61,14 @@ Expected: **26 passed, 0 failed**.
 3. Results are cached in `~/.vt_hash_cache.json` for 24 h to protect your
    API quota.
 
+## Example VirusTotal scan
+
+Example scan with the EICAR Anti Malware Testfile. The file is harmless, so the detections are expected.
+
+   ([The EICAR Anti Malware Testfile](https://www.eicar.org/download-anti-malware-testfile/))
+   
+   ![VirusTotal result for the EICAR file](example-scan.png)
+
 ## Limitations
 
 - **"No report found" ≠ safe.** VirusTotal only knows files someone submitted.
